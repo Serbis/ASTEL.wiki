@@ -1,1 +1,1 @@
-Welcome to the ASTEL wiki!
+This wiki describes a few topics that are not convenient to place in the Readme. It contains a list of ready-made solutions to fine-tune the component. Full list of custom attributes and a general description of the program logic.
