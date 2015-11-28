@@ -1,5 +1,5 @@
 This article is intended for those interested in the internal structure of the component.
-It describes only the general principles of work in a very short form. If you are interested in more detailed information, I encourage you to [JavaDoc documentation](https://cdn.rawgit.com/Serbis/ASTE/master/astel/javadoc/index.html).
+It describes only the general principles of work in a very short form. If you are interested in more detailed information, I encourage you to [JavaDoc documentation](https://cdn.rawgit.com/Serbis/ASTEL/master/astel/javadoc/index.html).
 
  So, technically it can be divided into two completely encapsulated from each other component - the lexical analyzer and a widget class.
 
