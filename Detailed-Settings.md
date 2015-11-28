@@ -17,3 +17,7 @@ syntaxEditText.setConstantsStyle(constStyle);
 syntaxEditText.setTextStyle(textStyle);
 ```
 ## Set text
+Text is set in the same way as in a normal EditText
+```java
+syntaxEditText.setText("public void method(int a);");
+```
